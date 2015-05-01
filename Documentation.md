@@ -5,62 +5,63 @@ I.    List of Abbreviations
 II.   Some Technical Terms English / German
 
 
-1. Einleitung
- 1. Problemstellung
- 1. Inhaltlicher Aufbau der Arbeit
- 1. Veränderung während der Arbeit
-1. Grundlagen
- 1. Was ist ein Projekt
- 1. Was ist Projektmanagement
-     1. Projektplanung
- 1. Ziele von Projekten
- 1. Aufwandsschätzung
-     1. Ablauf von Schätzungen
-     1. Problematik
-     1. Methoden
-          1. Algorithmisch
-          1. Vergleichend
-          1. Kennzahlen
-          1. Expertenbefragung
-     1. Verfahren
+1. Introduction
+ 1. Problem statement
+ 1. Content structure
+ 1. Purpose of the study
+1. Fundamentals / Theoretical background
+ 1. Characterisation of a projekt
+ 1. Characterisation of project management
+     1. System Engineering
+ 1. Project objectives
+ 1. Cost estimation in software engineering
+     1. Estimation Process
+     1. Difficulty of estimations
+     1. Methods for estimation
+          1. Algorithmic
+          1. Comparative
+          1. Operating figures
+          1. Expert discussion
+     1. Estimation techniques
           1. Function Point
           1. Cocomo
           1. PRICE
-1. Analyse
- 1. Schätzverfahren und ihre Einsatzmöglichkeit
+1. Analysis
+ 1. Possible field of application of the cost estimation techniques
      1. Function Point
      1. Cocomo
      1. PRICE
-     1. Ergebnis
- 1. Existierende Tools
+     1. Result
+ 1. Existing Tools
      1. Software
-     1. Webanwendungen
-     1. Apps
-     1. Gemeinsamkeiten
-1. Entwurf der Anwendung
- 1. Projektplanung
-     1. Ziele
-     1. Anforderungen
-     1. Aufwandsschätzung
- 1. Architektur
- 1. Komponenten
- 1. Datenbank
- 1. App-Design
-1. Realisierung
- 1. Prototyp
- 1. Einschränkungen
-1. Test
- 1. Testfälle
+     1. Web applications
+     1. Mobile applications
+     1. Commonality
+1. Application concept
+ 1. Project planning
+     1. Objectives
+     1. Requirements
+     1. Cost estimation
+ 1. Architecture
+ 1. Components
+ 1. Database design
+ 1. User Interface Design
+1. Implementation
+ 1. Prototype
+ 1. Restricitions
+1. Software Test
+ 1. Test cases
  1. Unittests
- 1. Anwender Rezessionen
-1. Fazit
- 1. Ergebnisse
- 1. Rückblick
- 1. Ausblick
+ 1. User review
+1. Conclusion
+ 1. Results
+ 1. Retrospection
+ 1. Outlook
+1. Concluding remarks
 
 III.   List of Source Code
 
-IV.    List of Schedules
+IV.    List of diagramms
 
 V.     List of Figures
 
