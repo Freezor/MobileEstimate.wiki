@@ -1,6 +1,6 @@
 #Seer - Cost Estimation Software
 
-The Seer - Cost Estimation Software is developed from Galorath Inc. in Los Angeles, USA. Galorath Inc offers Consulting and Software for Cost Estimation, Decision Support and Project Management.
+The Seer - Cost Estimation Software is developed by Galorath Inc. in Los Angeles, USA. Galorath Inc offers Consulting and Software for Cost Estimation, Decision Support and Project Management.
 
 Seer for Software is an Estimation Software for estimating development costs of software projects. This software contains methods for "estimating, planning, analyzing and managing complex software projects" (galorath.com/products/software/SEER-Software-Cost-Estimation). The Software contains a benchmark option which shows the user the trends of the project estimation progress in graphical format. Furthermore, the software contains tools for re-calculating projects using a database saving the progress and for Project Monitoring. 
 
