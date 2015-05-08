@@ -1,3 +1,7 @@
-Look, just because I don't be givin' no man a foot massage don't make it right for Marsellus to throw Antwone into a glass motherfuckin' house, fuckin' up the way the nigger talks. Motherfucker do that shit to me, he better paralyze my ass, 'cause I'll kill the motherfucker, know what I'm sayin'?
+#Seer - Cost Estimation Software
 
-Well, the way they make shows is, they make one show. That show's called a pilot. Then they show that show to the people who make shows, and on the strength of that one show they decide if they're going to make more shows. Some pilots get picked and become television programs. Some don't, become nothing. She starred in one of the ones that became nothing.
+The Seer - Cost Estimation Software is developed from Galorath Inc. in Los Angeles, United States of America. Galorath Inc offers Consulting and Software for Cost Estimation, Decision Support and Project Management.
+
+Seer for Software is an Estimation Software for estimating development costs of software projects. This software contains methods for "estimating, planning, analyzing and managing complex software projects" (galorath.com/products/software/SEER-Software-Cost-Estimation). The Software contains a benchmark option which shows the user the trends of the project estimation progress in graphical format. Furthermore, the software contains tools for re-calculating projects using a database saving the progress and for Project Monitoring. 
+
+For a new software estimation you create a new project estimation. In this process you can create an empty project or you can start with a scenario. Within the creation of a new project you can classify your project and select the start date. There is no precise description which estimation method you can use. You can only choose the sizing approach which is subdivided in functional, lines and sizing scale.
