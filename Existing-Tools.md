@@ -14,5 +14,6 @@ In the next step the user choose the estimation method he wants to use for this 
 Another feature of the software is the documentation and export function. All estimations can be exported to Microsoft Project, Microsoft Office, IBM Rational or other 3rd-party software. 
 SEER delivers thereby a huge variety of estimation methods, guided processes and many possibilities for documentation and reporting of all estimations. 
 
-#Custompart - Cost Estimators
+#PRICE - Cost Estimation Software
+
 
