@@ -1,4 +1,4 @@
-To get an overview of existing estimation software and typical features blabla.
+To get an overview of existing estimation software and typical features **blabla**.
 The following software projects were analyzed which features they inherit and what there advantages are. 
 
 #Seer - Cost Estimation Software
@@ -16,4 +16,7 @@ SEER delivers thereby a huge variety of estimation methods, guided processes and
 
 #PRICE - Cost Estimation Software
 
+The company PRICE Systems LLC provides agile and accurate estimating solutions. With their head office in Maunt Laurel, USA, and 12 locations world wide they offer since 1969 estimating acquisitions. They offer beside their own software solution for cost estimating consulting and education for cost estimation.
+
+For cost estimation, purchasing efficiency and budget planning PRICE Systems develops "multi-faceted cost estimating solutions"(http://www.pricesystems.com/en-us/leadership/priceoverview.aspx). Their biggest project is PRICE Estimating Systems(ESI) Framework that delivers solutions for estimating projects ans cost management. This framework is not specialized for estimating software projects but also other projects.
 
