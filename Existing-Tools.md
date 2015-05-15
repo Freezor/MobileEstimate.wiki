@@ -1,3 +1,6 @@
+To get an overview of existing estimation software and typical features blabla.
+The following software projects were analyzed which features they inherit and what there advantages are. 
+
 #Seer - Cost Estimation Software
 
 The Seer - Cost Estimation Software is developed by Galorath Inc. in Los Angeles, USA. Galorath Inc offers Consulting and Software for Cost Estimation, Decision Support and Project Management.
@@ -8,6 +11,8 @@ According to the software description, "a high-level software estimate can be de
 
 In the next step the user choose the estimation method he wants to use for this project. There are no specific methods listed the user can choose. The estimation methods are subdivided in functional, lines and sizing scale. These methods differ the measurement units for each estimation component. The most common methods are Lines of Code (LOC) and function bases sizing. The function based sizing works exactly as the function point method. The last point in the creation process is classifying the project and set the start date.
 
+Another feature of the software is the documentation and export function. All estimations can be exported to Microsoft Project, Microsoft Office, IBM Rational or other 3rd-party software. 
+SEER delivers thereby a huge variety of estimation methods, guided processes and many possibilities for documentation and reporting of all estimations. 
 
 #Custompart - Cost Estimators
 
