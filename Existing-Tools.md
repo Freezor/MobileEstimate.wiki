@@ -2,9 +2,11 @@
 
 The Seer - Cost Estimation Software is developed by Galorath Inc. in Los Angeles, USA. Galorath Inc offers Consulting and Software for Cost Estimation, Decision Support and Project Management.
 
-Seer for Software is an estimation software for "estimating, planning, analyzing and managing complex software projects" (galorath.com/products/software/SEER-Software-Cost-Estimation). The software contains a benchmark option which shows the trends of the project estimation progress in a graphical format. Furthermore, the software contains tools for re-calculating the project estimation using a database saving the progress.
+Seer for Software is an estimation software for "estimating, planning, analyzing and managing complex software projects" (galorath.com/products/software/SEER-Software-Cost-Estimation). Based on the SEER design principles the software contains an annotated and guided interface for defining projects, a parametric simulation engine and numerous standard and custom reporting options. Due to an open architecture API the SEER application can be integrated with enterprise applications ans  departmental productivity solutions. SEER specifies that all estimations within this software are repeatable and consistent.
 
-For a new software estimation you start with a new empty project or with a scenario. Within the creation of a new project you can classify it and select the start date. There is no precise description which estimation method you can use. You can only choose the sizing approach which is subdivided in functional, lines and sizing scale.
+According to the software description, "a high-level software estimate can be developed in a matter of minutes using SEER´s intuitive, window-based interface." To start a new estimation a dialogue guides the user through the process. In the first screen the user has to set project name and decides wether he creates an empty project or starts with a scenario. The scenarios are example projects with some data for starting the estimation. 
+
+In the next step the user choose the estimation method he wants to use for this project. There are no specific methods listed the user can choose. The estimation methods are subdivided in functional, lines and sizing scale. These methods differ the measurement units for each estimation component. The most common methods are Lines of Code (LOC) and function bases sizing. The function based sizing works exactly as the function point method. The last point in the creation process is classifying the project and set the start date.
 
 
 #Custompart - Cost Estimators
