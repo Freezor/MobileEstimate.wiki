@@ -20,3 +20,10 @@ The company PRICE Systems LLC provides agile and accurate estimating solutions. 
 
 For cost estimation, purchasing efficiency and budget planning PRICE Systems develops "multi-faceted cost estimating solutions"(http://www.pricesystems.com/en-us/leadership/priceoverview.aspx). Their biggest project is PRICE Estimating Systems(ESI) Framework that delivers solutions for estimating projects ans cost management. This framework is not specialized for estimating software projects but also other projects.
 
+
+#SLIM Estimate
+
+
+#Kinvey
+
+
