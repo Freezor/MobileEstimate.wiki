@@ -30,9 +30,10 @@ The homepage got not into detail how this suggestion works.
 For a new estimating the user can use the SLIM Database and the QSMA knowledge. QSMA owns a huge database with past projects and industry standard estimation. This knowledge can be used for new estimations.
 
 For better use in the company the SLIM Estimate inherits interfaces to MS Office and the possibility export estimations as a web representation.
-SLIM Estimate iefert hiermit ein großes Softwarepaket mit vielen Funktionalitäten. Vor allem der Zugriff auf eine große Datenbank und die Knowledge Base von QSM ist ein echter Mehrwert dieser Anwendung. Dadurch kann in neuen Projekten auf die Erfahrungen vergangener Projekte zugegriffen werden und aus diesen Erfahrungen profitiert werden.
+SLIM Estimate liefert hiermit ein großes Softwarepaket mit vielen Funktionalitäten. Vor allem der Zugriff auf eine große Datenbank und die Knowledge Base von QSM ist ein echter Mehrwert dieser Anwendung. Dadurch kann in neuen Projekten auf die Erfahrungen vergangener Projekte zugegriffen werden und aus diesen Erfahrungen profitiert werden.
 
 
 #Kinvey
 Kinvey ist ein Softwareentwickler aus Bosten deren Hauptgeschäft die Entwicklung von Apps für Unternehmen ist. Im Bezug auf Kostenschätzungen ist das Unternehmen dennoch sehr interessant. Da die mobilen Anwendungen individuell für Unternehmen erstellt werden müssen diesen Unternehmen immer eine Kostenvoranschlag gemacht werden. Kinvey bietet eine Onlineschätzung für mobile Anwendungen an mit der potentielle Kunden den Aufwand für ihre Anwendung schätzen können. Hierbei werden auf der Seite der Schätzungen die Kosten und die Zeitdauer angezeigt die der Kunde bei einer Eigenentwicklung aufwenden müsste, sowie die Kosten die für den Kunden anfallen wenn Kinvey die App für das Unternehmen entwickelt. Die Kosten bei der Entwicklung durch Kinvey sind hierbei stets günstiger als eine Eigenentwicklung.
+
 
