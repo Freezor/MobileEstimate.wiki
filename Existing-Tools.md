@@ -25,6 +25,9 @@ For cost estimation, purchasing efficiency and budget planning PRICE Systems dev
 SLIM Estimate is a cost estimating software developed by Quantity Software Management (QSM), an estimation company with their headoffice in McLean, USA. 
 (http://qsma.com/slim-estimate/)
 
+The SLIM Estimate software provides a flexible cost estimation which align the estimation to the project size and new technologies. The estimation will hereby in the curse of the project enhanced. Integrated schedules offer simple exports of an existing calculation. The software can suggest alternate solutions calculated on past projects.
+The homepage got not into detail how this suggestion works.
+
 
 
 
