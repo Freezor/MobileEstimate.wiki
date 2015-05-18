@@ -34,3 +34,5 @@ SLIM Estimate iefert hiermit ein großes Softwarepaket mit vielen Funktionalitä
 
 
 #Kinvey
+Kinvey ist ein Softwareentwickler aus Bosten deren Hauptgeschäft die Entwicklung von Apps für Unternehmen ist. Im Bezug auf Kostenschätzungen ist das Unternehmen dennoch sehr interessant. Da die mobilen Anwendungen individuell für Unternehmen erstellt werden müssen diesen Unternehmen immer eine Kostenvoranschlag gemacht werden. Kinvey bietet eine Onlineschätzung für mobile Anwendungen an mit der potentielle Kunden den Aufwand für ihre Anwendung schätzen können. Hierbei werden auf der Seite der Schätzungen die Kosten und die Zeitdauer angezeigt die der Kunde bei einer Eigenentwicklung aufwenden müsste, sowie die Kosten die für den Kunden anfallen wenn Kinvey die App für das Unternehmen entwickelt. Die Kosten bei der Entwicklung durch Kinvey sind hierbei stets günstiger als eine Eigenentwicklung.
+
