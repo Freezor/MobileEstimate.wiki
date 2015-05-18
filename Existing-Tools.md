@@ -30,8 +30,7 @@ The homepage got not into detail how this suggestion works.
 For a new estimating the user can use the SLIM Database and the QSMA knowledge. QSMA owns a huge database with past projects and industry standard estimation. This knowledge can be used for new estimations.
 
 For better use in the company the SLIM Estimate inherits interfaces to MS Office and the possibility export estimations as a web representation.
-
-
+SLIM Estimate iefert hiermit ein großes Softwarepaket mit vielen Funktionalitäten. Vor allem der Zugriff auf eine große Datenbank und die Knowledge Base von QSM ist ein echter Mehrwert dieser Anwendung. Dadurch kann in neuen Projekten auf die Erfahrungen vergangener Projekte zugegriffen werden und aus diesen Erfahrungen profitiert werden.
 
 
 #Kinvey
