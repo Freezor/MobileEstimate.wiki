@@ -21,6 +21,9 @@ The company PRICE Systems LLC provides agile and accurate estimating solutions. 
 
 For cost estimation, purchasing efficiency and budget planning PRICE Systems develops "multi-faceted cost estimating solutions"(http://www.pricesystems.com/en-us/leadership/priceoverview.aspx). Their biggest project is PRICE Estimating Systems(ESI) Framework that delivers solutions for estimating projects ans cost management. This framework is not specialized for estimating software projects but also other projects.
 
+The Integrated Approach to Lifecicle Cost Management includes a Cost Estimation Framework. With this framework project estimates can be realized by all methods. The Cost Estimation Framework uses data-driven findings for the collection of estimates.
+
+There are not given any details about cost of software or licensing. This information must specifically enquired by Price Systems.
 
 #SLIM Estimate
 SLIM Estimate is a cost estimating software developed by Quantity Software Management (QSMA), an estimation company with their headoffice in McLean, USA. 
@@ -31,10 +34,10 @@ The homepage got not into detail how this suggestion works.
 For a new estimating the user can use the SLIM Database and the QSMA knowledge. QSMA owns a huge database with past projects and industry standard estimation. This knowledge can be used for new estimations.
 
 For better use in the company the SLIM Estimate inherits interfaces to MS Office and the possibility export estimations as a web representation.
-SLIM Estimate liefert hiermit ein großes Softwarepaket mit vielen Funktionalitäten. Vor allem der Zugriff auf eine große Datenbank und die Knowledge Base von QSM ist ein echter Mehrwert dieser Anwendung. Dadurch kann in neuen Projekten auf die Erfahrungen vergangener Projekte zugegriffen werden und aus diesen Erfahrungen profitiert werden.
+SLIM Estimate delivers hereby a great software package with many functionalities. Especially the access to a large database and the knowledge base of QSM is a real added value to the application. As a result,it is possible in new projects to access the experience of past projects and get the benefit from this experience.
 
 
 #Kinvey
-Kinvey ist ein Softwareentwickler aus Bosten deren Hauptgeschäft die Entwicklung von Apps für Unternehmen ist. Im Bezug auf Kostenschätzungen ist das Unternehmen dennoch sehr interessant. Da die mobilen Anwendungen individuell für Unternehmen erstellt werden müssen diesen Unternehmen immer eine Kostenvoranschlag gemacht werden. Kinvey bietet eine Onlineschätzung für mobile Anwendungen an mit der potentielle Kunden den Aufwand für ihre Anwendung schätzen können. Hierbei werden auf der Seite der Schätzungen die Kosten und die Zeitdauer angezeigt die der Kunde bei einer Eigenentwicklung aufwenden müsste, sowie die Kosten die für den Kunden anfallen wenn Kinvey die App für das Unternehmen entwickelt. Die Kosten bei der Entwicklung durch Kinvey sind hierbei stets günstiger als eine Eigenentwicklung.
+Kinvey is a software developer from Boston whose main business is the development of apps for business. In terms of cost estimates, the company is still very interesting. Since this company's mobile applications are developed individually for companies they need getting a cost estimate. 
 
-
+Kinvey offers an online estimate for mobile applications with the potential customers can estimate the costs for their application. Here, the estimates are on the side of the cost and the length of time indicated by the customer would have to spend at a natural development, as well as the costs incurred for the customer if Kinvey developed the app for the company. The cost of developing through Kinvey here are always cheaper than a proprietary development.
