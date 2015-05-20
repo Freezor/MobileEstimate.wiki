@@ -1,11 +1,12 @@
-To get an overview of existing estimation software and typical features **blabla**.
-The following software projects were analyzed which features they inherit and what there advantages are. 
+To get an overview of existing estimation software , their typical features and how you can license them, the following chapter describes some of the biggest estimation software projects.
 
 #Seer - Cost Estimation Software
 
-The Seer - Cost Estimation Software is developed by Galorath Inc. in Los Angeles, USA. Galorath Inc offers Consulting and Software for Cost Estimation, Decision Support and Project Management.
+The Seer - Cost Estimation Software is developed by Galorath Inc. in Los Angeles, USA. Galorath Inc offers Consulting and Software for Cost Estimation, Decision Support and Project Management. 
 
-Seer for Software is an estimation software for "estimating, planning, analyzing and managing complex software projects" (galorath.com/products/software/SEER-Software-Cost-Estimation). Based on the SEER design principles the software contains an annotated and guided interface for defining projects, a parametric simulation engine and numerous standard and custom reporting options. Due to an open architecture API the SEER application can be integrated with enterprise applications and departmental productivity solutions. SEER specifies that all estimations within this software are repeatable and consistent.
+Seer for Software is an estimation software for "estimating, planning, analyzing and managing complex software projects" (galorath.com/products/software/SEER-Software-Cost-Estimation). Based on the SEER design principles the software contains an annotated and guided interface for defining projects, a parametric simulation engine and numerous standard and custom reporting options. Due to an open architecture API the SEER application can be integrated with enterprise applications and departmental productivity solutions. SEER specifies that all estimations within this software are repeatable and consistent. 
+
+The software can be bought in an estimator, project manager and studio version. The estimator version inherits only standard estimation whereas the project manager and studio version allow estimation checking and and access to the projects database. The studio version allows also independent crosscheck and verification. The price of each software version is nowhere specified.
 
 According to the software description, "a high-level software estimate can be developed in a matter of minutes using SEER´s intuitive, window-based interface"(http://galorath.com/wp-content/uploads/2014/08/SEERforSoftware2.pdf). To start a new estimation a dialogue guides the user through the process. In the first screen the user has to set project name and decides wether he creates an empty project or starts with a scenario. The scenarios are example projects with some data for starting the estimation. 
 
