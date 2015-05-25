@@ -19,7 +19,7 @@ SEER delivers thereby a huge variety of estimation methods, guided processes and
 
 The company PRICE Systems LLC provides agile and accurate estimating solutions. With their head office in Maunt Laurel, USA, and 12 locations world wide they offer since 1969 estimating acquisitions. They offer beside their own software solution for cost estimating consulting and education for cost estimation.
 
-For cost estimation, purchasing efficiency and budget planning PRICE Systems develops "multi-faceted cost estimating solutions"(http://www.pricesystems.com/en-us/leadership/priceoverview.aspx). Their biggest project is PRICE Estimating Systems(ESI) Framework that delivers solutions for estimating projects ans cost management. This framework is not specialized for estimating software projects but also other projects.
+For cost estimation, purchasing efficiency and budget planning PRICE Systems develops "multi-faceted cost estimating solutions"(http://www.pricesystems.com/en-us/leadership/priceoverview.aspx). Their biggest project is the PRICE Estimating Systems(ESI) Framework that delivers solutions for estimating projects ans cost management. This framework is not specialized for estimating software projects but also other projects.
 
 The Integrated Approach to Lifecicle Cost Management includes a Cost Estimation Framework. With this framework project estimates can be realized by all methods. The Cost Estimation Framework uses data-driven findings for the collection of estimates.
 
@@ -30,6 +30,7 @@ SLIM Estimate is a cost estimating software developed by Quantity Software Manag
 (http://qsma.com/slim-estimate/)
 
 The SLIM Estimate software provides a flexible cost estimation which align the estimation to the project size and new technologies. The estimation will hereby in the curse of the project enhanced. Integrated schedules offer simple exports of an existing calculation. The software can suggest alternate solutions calculated on past projects.
+
 The homepage got not into detail how this suggestion works.
 For a new estimating the user can use the SLIM Database and the QSMA knowledge. QSMA owns a huge database with past projects and industry standard estimation. This knowledge can be used for new estimations.
 
@@ -44,4 +45,4 @@ Kinvey offers an online estimate for mobile applications with the potential cust
 
 The cost estimation process is simple. The estimation schedule is an one-page where the user can select the components of his application. The user is guided through some question about features the application should contain. To answer these questions the user can either select one answer or more, which depends on the actual question. After each step the user can see the actual cost estimation of the project. 
 
-Die Kosten werden hierbei anhand der gewählten Komponenten und der geschätzten mann tagen berechnet.  Es ist möglich in einer weiteren Übersicht diese Kostenschätzungen per Hand nochmals anzupassen. Was jedoch nicht möglich ist ist die Möglichkeit eigene Komponenten zu definieren und der Schätzung hinzuzufügen. Die einzelnen Punkte, die der BEnutzer wählen kann sind.....
+The costs are calculated from the selected components in man days. It is possible to adapt in a further overview these cost estimates by hand again. What is not possible is the ability to define and add your own components for the estimation. The individual items that the user can choose are sorted by groups and displayed graphically. Estimating the cost of app development can also be used for your own estimates, but there is no way to export this estimate.
