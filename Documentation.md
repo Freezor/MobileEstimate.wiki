@@ -1,8 +1,10 @@
 #Table of Contents
 
-I.    List of Abbreviations 
+I.    Acknowledgement
 
-II.   Some Technical Terms English / German
+II.    List of Abbreviations 
+
+III.   Some Technical Terms English / German
 
 
 1. Introduction
@@ -11,6 +13,7 @@ II.   Some Technical Terms English / German
  1. Purpose of the study
  1. [[Existing Tools]]
      1. [[Commonality]]
+ 1. The market
 1. Fundamentals / Theoretical background
  1. Characterization of a project
  1. Characterization of project management
@@ -50,18 +53,18 @@ II.   Some Technical Terms English / German
  1. Outlook
 1. Concluding remarks
 
-III.   List of Source Code
+IV.   List of Source Code
 
-IV.    List of diagramms
+V.    List of diagramms
 
-V.     List of Figures
+VI.     List of Figures
 
-VI.    Bibliography
+VII.    Bibliography
 
-VII.   Glossary
+VIII.   Glossary
 
-VIII.  Appendix 1: Project Goals
+IX.  Appendix 1: Project Goals
 
-IX.    Appendix 2: Requirements
+X.    Appendix 2: Requirements
 
-X.     Appendix 3: Source Code Abstract
+XI.     Appendix 3: Source Code Abstract
