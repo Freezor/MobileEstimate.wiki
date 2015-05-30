@@ -11,7 +11,7 @@ III.   Some Technical Terms English / German
  1. Problem statement
  1. Content structure
  1. Purpose of the study
- 1. [[Existing Tools]]
+ 1. [[State of the art]]
      1. [[Commonality]]
  1. The market
 1. Fundamentals / Theoretical background
