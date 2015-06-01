@@ -14,7 +14,7 @@ The hereby created application provides IT project managers a more efficient way
 
 
 
-##Abstrakt (german)
+##Kurzfassung(german)
 Diese Bachelorarbeit beschäftigt sich mit der Umsetzung einer mobilen Anwendung, die Verfahren zur Aufwandsschätzung von IT-Projekten vereinfachen soll. Für diese Aufwandsschätzung gibt es verschiedene Verfahren, die zu verschiedenen Phasem der Projekte eingesetzt werden können. 
 
 Das Hauptaugenmerk dieser Arbeit liegt auf dem Problem dieser Aufwandsschätzungen, dass diese Schätzungen oftmals eine gewisse Zeit benötigen und nicht vor Ort beim Kunden durchgeführt werden können. Weiterhin kann nur beschränkt auf bereits abgeschlossene Projekte zurückgegriffen werden. Um eine schnellere Schätzung durchzuführen beschreibt diese Arbeit den Entwurf und die Umsetzung einer mobilen Anwendung für die Aufwandsschätzung von IT-Projekten. 
