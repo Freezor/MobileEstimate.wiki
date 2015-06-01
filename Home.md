@@ -5,12 +5,13 @@ This wiki contains the documentation of the bachelor thesis and the technical do
 #Cost estimation in IT-projects via mobile application / Aufwandsschätzung für IT Projekte mittels mobiler Anwendung
 
 ##Abstract (english)
-This paper describes a mobile application that was designed to simplify the cost estimation process of IT projects. There are various methods that can be used at different times of the project for cost estimation.
+This paper describes a mobile application that was designed to simplify the cost estimation process of IT projects. There are various methods that can be used at different phases of the. All estimation methods require input data that support the process. These data is based on the experience of past projects and further information is provided by the customer. Different Phases and different estimating methods also change the estimation result which make it difficult to keep track on the changes and. All different methods need to be elaborated from the scratch what make a comparison between the methods expensive. It is also difficult to access information of past and similar projects if it is not the experience of the project manager.
 
-Cost estimations often require a certain time and cannot be performed at the customer site. Furthermore, the recourse to already completed projects is limited. To carry out a rapid estimate this paper describes the design and implementation of a mobile application for cost estimation of IT projects.
+The implemented application focus on the estimation process of an IT project. It provides several cost estimation methods to the user and the possibility to access on similar projects. While the user can change the method and adjust the estimation all changes are tracked. The app has also dispose of a database with all past projects. Within the creation process there is the possibility to search for similar projects and to base the new estimation upon this project. For a better user experience the application comply with the Google design patterns. 
 
-This mobile application enables faster cost estimation at the customer site. To improve this estimation the application has a database connection, with which the user got access to previous projects and can improve his estimation. The individual cost estimation methods are analyzed to determine which are suitable for an implementation in the mobile application.
-The hereby created application provides IT project managers a more efficient way for cost estimation and a faster way to present the estimation results to the customer.
+To understand which estimation methods are suited for the mobile application these methods are analyzed concerning to their ability for the implementation. The application attempt to give the possibility to simplify and improve this process. The results show that a mobile application helps project managers to create faster cost estimation.
+
+
 
 
 
