@@ -10,14 +10,16 @@ III.   Some Technical Terms English / German
 1. Introduction
  1. Problem statement
  1. Content structure
- 1. Purpose of the study
  1. [[State of the art]]
      1. [[Commonality]]
  1. The market
+ 1. Purpose of the study
 1. Fundamentals / Theoretical background
  1. Characterization of a project
  1. Characterization of project management
      1. System Engineering
+     1. Development Process
+     1. Categorization of projects
  1. Cost estimation in software engineering
      1. Estimation Process
      1. Difficulty of estimations
@@ -30,7 +32,8 @@ III.   Some Technical Terms English / German
           1. Function Point
           1. COCOMO
           1. PRICE
-     1. Commonality
+          1. Commonality
+     1. Conclusion
 1. Application concept
  1. Project planning
      1. Objectives
