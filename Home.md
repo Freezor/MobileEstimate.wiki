@@ -1,6 +1,7 @@
 #About
 
 This wiki contains the documentation of the bachelor thesis and the technical documentation of this project. 
+The documentation of the bachelor thesis can be found as a pdf file in the git directory. 
 
 #Cost estimation in IT-projects via mobile application / Aufwandsschätzung für IT Projekte mittels mobiler Anwendung
 
