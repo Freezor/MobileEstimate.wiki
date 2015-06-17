@@ -2,7 +2,8 @@ In the literature there is a great number of techniques and software for cost es
 We can suppose that this software represents the state of the art in cost estimation. For an overview of the existing tools and to improve the developed application the following chapter describes the leading software for cost estimation.
 
 #Seer - Cost Estimation Software
-The Seer - Cost Estimation Software is developed by Galorath Inc. in Los Angeles, USA. Galorath Inc. offers Consulting and Software for Cost Estimation, Decision Support and Project Management. The company was founded in 1979 with the goal to improve the software and hardware development process in the industry. The next step was to improve their consulting quality by developing their own tools for this process. Seer is the name of their toolset whit a large variety of how the different tools support the development process of new products.
+
+The “Seer - Cost Estimation Software” is developed by Galorath Inc. in Los Angeles, USA. Galorath Inc. offers Consulting and Software for Cost Estimation, Decision Support and Project Management. The company was founded in 1979 with the goal to improve the software and hardware development process in the industry. The next step was to improve their consulting quality by developing their own tools for this process. Seer is the name of their toolset whit a large variety of how the different tools support the development process of new products.
 
 Seer for Software is an estimation application for "estimating, planning, analyzing and managing complex software projects" (galorath.com/products/software/SEER-Software-Cost-Estimation). Based on the SEER design principles the software contains an annotated and guided interface for defining projects, a parametric simulation engine and numerous standard and custom reporting options. Due to an open architecture API the SEER application can be integrated with enterprise applications and departmental productivity solutions. Galorath specifies that all estimations within this software are repeatable and consistent. 
 
@@ -14,13 +15,16 @@ The software can be bought in an estimator, project manager and studio version. 
 
 #PRICE - Cost Estimation Software
 
-The company PRICE Systems LLC provides agile and accurate estimating solutions. With their head office in Maunt Laurel, USA, and 12 locations worldwide they offer since 1969 estimating acquisitions. They offer beside their own software solution for cost estimating consulting and education for cost estimation.
+PRICE Systems L.L.C. provides agile and accurate estimating solutions. With their head office in Maunt Laurel, USA, and 12 locations worldwide they offer since 1969 estimating acquisitions. Their Software Development Cost Model is one of the oldest and most widely used software parametric models for software development projects. In 2003 PRICE released their Software TruePlanning, which contains methods that estimate the scope, cost, effort and schedule for software projects.
 
-For cost estimation, purchasing efficiency and budget planning PRICE Systems develops "multi-faceted cost estimating solutions"(http://www.pricesystems.com/en-us/leadership/priceoverview.aspx). Their biggest project is the PRICE Estimating Systems (ESI) Framework that delivers solutions for estimating projects ans cost management. This framework is not specialized for estimating software projects but also other projects.
+For cost estimation, purchasing efficiency and budget planning PRICE Systems develops "multi-faceted cost estimating solutions" (http://www.pricesystems.com/en-us/leadership/priceoverview.aspx). Their biggest project is the PRICE Estimating Systems (ESI) Framework that delivers solutions for estimating projects and cost management. This framework is not specialized for estimating only software projects but also other projects.
 
-The Integrated Approach to Lifecycle Cost Management includes a Cost Estimation Framework. With this framework project estimates can be realized by all methods. The Cost Estimation Framework uses data-driven findings for the collection of estimates.
+The integrated approach to Lifecycle Cost Management contains the PRICE Cost Estimation Framework. It is possible to estimate with all current state of the art cost estimations. The collaboration with other users is also possible as well as sharing the results through the program. This allows faster teamwork and a better estimation output. A data driven method for all estimations allows to compare the estimation with already completed projects. True Mapper allows also estimation output to a specific work breakdown structure or cost element structure for accurate top-down and bottom-up estimate
+comparisons. Mappings can be stored, retrieved, and modified to keep
+pace even as program activities change. Beyond specific cost estimating products and services, PRICE Systems offers strategic cost management services. They collaborate with estimators, engineers, project managers, and financial and executive management to design and implement integrated cost management
+systems that meet the unique challenges in the environment.
 
-There are not given any details about cost of software or licensing. This information must specifically enquired by Price Systems.
+There are not given any details about the cost of the software or licensing. This information must specifically enquire by Price Systems.
 
 #SLIM Estimate
 SLIM Estimate is a cost estimating software developed by Quantity Software Management (QSMA), an estimation company with their head office in McLean, USA. 
