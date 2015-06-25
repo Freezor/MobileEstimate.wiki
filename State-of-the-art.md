@@ -1,3 +1,5 @@
+SOTA
+
 In the literature there is a great number of techniques and software for cost estimation in software projects. Most of them combine many techniques and let the user choose how he will start his estimation. The companies behind these applications can rely on a long-time experience with cost estimation of IT projects. 
 We can suppose that this software represents the state of the art in cost estimation. For an overview of the existing tools and to improve the developed application the following chapter describes the leading software for cost estimation.
 
@@ -27,8 +29,7 @@ systems that meet the unique challenges in the environment.
 There are not given any details about the cost of the software or licensing. This information must specifically enquire by Price Systems.
 
 #SLIM Estimate
-SLIM Estimate is a cost estimating software developed by Quantity Software Management (QSMA), an estimation company with their head office in McLean, USA. 
-(http://qsma.com/slim-estimate/)
+SLIM Estimate is a cost estimating software developed by Quantity Software Management (QSM), an estimation company with their head office in McLean, USA. (http://qsma.com/slim-estimate/) QSM was founded in 1978 as a software management consultant company for measure, estimate and control projects. Beside their consulting business segment they develop the SLIM Software which contains software for controlling, metrics and estimation.
 
 The SLIM Estimate software provides a flexible cost estimation which align the estimation to the project size and new technologies. The estimation will hereby in the curse of the project enhanced. Integrated schedules offer simple exports of an existing calculation. The software can suggest alternate solutions calculated on past projects.
 
