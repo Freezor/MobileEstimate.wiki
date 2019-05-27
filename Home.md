@@ -1,18 +1,18 @@
-#About
+# About
 
 This wiki contains the documentation of the bachelor thesis and the technical documentation of this project. 
 The documentation of the bachelor thesis can be found as a pdf file in the git directory. 
 
-#Cost estimation in IT-projects via mobile application / Aufwandsschätzung für IT Projekte mittels mobiler Anwendung
+# Cost estimation in IT-projects via mobile application / Aufwandsschätzung für IT Projekte mittels mobiler Anwendung
 
-##Abstract (english)
+## Abstract (english)
 Cost estimation is an important element for planning software projects and can be responsible for success or failure of the project. It is even more important to estimate as precisely as possible to guide the project to success. There are several methods for these estimations that can be used at different phases of the project. These methods of estimation lean their result on the information they get from the development process and the artifacts of the particular project phase. These include requirement documents, diagrams or the program code itself. All available artifacts are depending on the used process model and the project phase. Based on the described information a categorization for the actual project can be made, to find the “best fitting” estimation method for the current estimation.
 
 The developed application aims to makes the estimation process in IT-projects simpler and more efficient. It supports the beginning of the project with selecting the best estimation method on the background of the existing artifacts. By indicating all available Artifacts and with the categorization one or more estimation methods are suggested to the user. In the course of the project new accrued artifacts and categorization can affect the estimation method. These new gained information can be recorded in the application. As a result the costs are recalculated. Already completed projects are made accessible with a database. With this database the application call also identify similar and completed projects to improve the actual estimation.
 
 
 
-##Kurzfassung(german)
+## Kurzfassung(german)
 Die Schätzung des Aufwands ist ein zentraler Bestandteil der Planung  von SW-Projekten und kann für deren Erfolg oder Misserfolg mitverantwortlich sein. Umso wichtiger ist es, dass die Aufwandsschätzungen möglichst genau sind. 
 Für diese Kostenschätzverfahren existieren verschiedene Methoden, die in bestimmten Phasen eines Projektes eingesetzt werden können. Diese Schätzmethoden stützen ihr Ergebnis auf die Informationen aus dem Entwicklungsprozess und den Artefakten die in der jeweiligen Projektphase zur Verfügung stehen. Hierzu gehören beispielsweise Anforderungsdokumente, Diagramme oder Programmcode selbst. Die Artefakte, die hierbei zur Verfügung stehen, hängen neben der Projektphase davon ab, welches Vorgehensmodell in dem Projekt verwendet wird. Auf Basis der beschriebenen Informationen kann eine Kategorisierung der aktuellen Projektsituation vorgenommen werden, welche es ermöglicht das „am besten passende“ Schätzverfahren als Grundlage für die aktuelle Aufwandsberechnung zu bestimmen. 
 
